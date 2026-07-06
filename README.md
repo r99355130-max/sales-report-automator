@@ -16,14 +16,7 @@ A single-file, fully responsive landing page for a fictional bike repair shop. O
 - Interactive elements (hover states, working CTA buttons)
 - Real structure a small business would actually need: services + pricing, process explanation, contact/booking section
 
-**How to use this for pitching:**
-Send the file (or host it free on Netlify/GitHub Pages and send the live link) alongside a message like:
 > "Here's an example of a small business site I built — I can build something similar for you in about a week."
-
-**To host it live for free (recommended — links convert better than attachments):**
-1. Go to [netlify.com/drop](https://app.netlify.com/drop)
-2. Drag the HTML file in
-3. You get a live URL instantly — use that in your pitches
 
 ---
 
@@ -63,19 +56,5 @@ Best Day: 2026-06-05 (₹16,650.00)
   Ceramic Mug               ₹7,350.00
   Filter Papers             ₹2,880.00
 ```
-
-**How to use this for pitching:**
-Show the script and this output as proof of concept, and offer to adapt it to a client's actual sales export format. This is a great one for direct outreach to small shop owners, cafes, or online sellers.
-
 ---
 
-## Putting these on GitHub (recommended)
-
-A free GitHub account makes both projects easy to share as live links:
-1. Create a GitHub account if you don't have one
-2. Create a new repository (e.g., `freelance-portfolio`)
-3. Upload both project folders
-4. For the landing page, enable **GitHub Pages** (Settings → Pages) to get a free live link
-5. Add a short description to each repo — this becomes your credibility when clients check your profile
-
-Having live, working links (not just screenshots) is one of the biggest trust signals for a freelancer with no reviews yet.
